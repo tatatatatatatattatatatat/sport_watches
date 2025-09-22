@@ -1,0 +1,410 @@
+.img{
+    width: 30px;
+    height: 30px;
+    margin: auto;
+    
+}
+.img1{
+    width: 25px;
+    height: 25px;
+    margin: auto;
+    margin-right: 13px;
+}
+    
+ul{
+    list-style: none;
+}   
+a{
+    text-decoration: none;
+    color: white;
+} 
+ul{
+    display: flex;
+    gap: 20px;
+    
+}
+.uwijty{
+    display: flex;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #2a2a2a;
+    color: white;
+    font-size: 20px ;
+    align-items: center;
+    padding:0 100px;
+    position: fixed ;
+    width: 87%;
+   
+
+    
+   
+    
+}
+
+.logo{
+    height: 30px;
+    padding-left: 20px;
+    
+}
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #272727;
+    color: white;
+    
+}
+.headerbutton{
+    color: white;
+    background-color: blueviolet;
+    border-radius: 30px;
+    box-shadow: 0px 0px 25px blueviolet;
+    padding: 7px 30px;
+    border: none;
+    font-size: 18px;
+
+}
+.headerbutton:hover{
+    background-color: aliceblue;
+    color: black;
+
+
+}
+li{
+    margin: auto;
+}
+.img2{
+    height: 500px;
+}
+.pierwsza{
+    background-image: url("c837a6_831fe7c79e9e45869554588550034ac1~mv2.jpg");
+    color: white;
+    padding-bottom: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-top:200px ;
+}
+.odyn3{
+    font-size: 28.8px;
+    margin: 0px;
+}
+.odyn1{
+    font-size: 84.4px;
+    margin: 0px;
+}
+.odynp{
+    font-size: 28.8px;
+    margin: 0px;
+}
+.odynbutton{
+    color: white;
+    font-size: 18px;
+    background-color: blueviolet;
+    border-radius: 20px;
+    box-shadow: 0px 0px 25px blueviolet;
+    width: 165px;
+    height: 46px;
+    margin-top: 20px;
+
+}
+.odynbutton:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.druga{
+    background-image: url("7def3f_0d6de723f89447cb97751ee4eebfedef~mv2.avif"), url("https://static.wixstatic.com/media/c837a6_717fda30f359459d82adc64dc73600d2~mv2.png/v1/fill/w_320,h_1080,al_c,q_85,enc_avif,quality_auto/c837a6_717fda30f359459d82adc64dc73600d2~mv2.png");
+    background-repeat: no-repeat;
+    background-position: left center, right center;
+    display: flex;
+    justify-content: space-around;
+    padding: 200px 100px;
+    background-size: 68% 100%, 30% 100%;
+    margin-top: 30px;
+   
+    
+}  
+.tel{
+    width: 350px;
+    height: 480px;
+    
+
+} 
+.divdruga{
+    color: white;
+    width: 50%;
+    
+        
+}
+.divdrugawnutri{
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    
+}
+.ikonka{
+    width: 75px;
+}
+.kontr{
+    font-size: 16px;
+    margin: auto 0;
+    
+}
+.planujte{
+    font-size: 55px;
+}
+.ce_abzac{
+    font-size: 18px;
+}
+    .section {
+      display: flex;
+      height: 900px;
+
+      
+    }
+    .left-side-3 {
+      background-image: url('https://static.wixstatic.com/media/c837a6_d606b769d4934fb6b759000cfd3ac62b~mv2.png/v1/fill/w_478,h_900,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_d606b769d4934fb6b759000cfd3ac62b~mv2.png');
+      background-position: center;
+      border-right: 30px solid #272727;
+      border-top: 30px solid #272727;
+      width: 30%;
+      
+    }
+    .right-side-3 {
+      background-color: #2c2c2c;
+      padding: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-top: 30px solid #272727;
+      width: 70%;
+      
+    }
+    .text_tretia h2 {
+      font-size: 58.8px;
+      width: 800px;
+      color: #ffffff;
+      margin-bottom: 10px;
+
+    }
+    .text_tretia p {
+        width: 650px;
+      font-size: 16px;
+      color: #ffffff;
+    }
+    .dwagodynyka{
+        height: 409px;
+        padding-top: 200px;
+    }
+    .czetwerta{
+        text-align: center;
+        margin-top: 100px;
+        padding-bottom: 100px;
+    }
+    .img-4{
+        width: 70%;
+    }
+    .perszyj-4 h2{
+        font-size: 57.6px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    .perszyj-4{
+        width: 60%;
+        margin: 0px auto;
+    }
+    .perszyj-4 p{
+        font-size: 17px;
+    }
+    .czotyrybutton{
+    color: white;
+    font-size: 18px;
+    background-color: blueviolet;
+    border-radius: 30px;
+    box-shadow: 0px 0px 25px blueviolet;
+    padding: 15px 80px;
+    margin-top: 20px;
+    }
+    .czotyrybutton:hover{
+    background-color: aliceblue;
+    color: black;
+    }
+    .drugyj-4{
+        background-image: url('https://static.wixstatic.com/media/c837a6_f9e52562144944449741488bfd2681f4~mv2.png/v1/fill/w_1571,h_1501,al_c,q_95,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_f9e52562144944449741488bfd2681f4~mv2.png');
+        background-position: center;
+    }
+    .pjata{
+        
+        background-image: url('https://static.wixstatic.com/media/c837a6_3d70bc85a2f34c90b13d2b57fa942a1b~mv2.jpg/v1/fill/w_1891,h_935,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_3d70bc85a2f34c90b13d2b57fa942a1b~mv2.jpg');
+        height: 100vh;
+        background-attachment:fixed ;
+        background-size: cover;
+        
+        
+    }
+    .div-pjata-wnutri-2 h1{
+        font-size: 50px;
+        max-width: 390px;
+        
+    }
+    .div-pjata-wnutri-2 p{
+        font-size: 17px;
+        max-width: 441px;
+    }
+    .div-pjata{
+        padding-top: 100px;
+        padding-left: 220px;
+    }
+    .div-pjata-wnutri-1{
+        display: flex;
+        gap: 30px;
+        font-size: 14px;
+    }
+    .div-siomyj-1{
+        background-image: url('https://static.wixstatic.com/media/7def3f_462725e4eba24bbd96570b5a7112b71e~mv2.jpg/v1/fill/w_683,h_1193,al_l,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7def3f_462725e4eba24bbd96570b5a7112b71e~mv2.jpg');
+        height: 954px;
+        width: 520px;
+        background-repeat: no-repeat;
+        background-position: top center;
+        background-size: cover;
+        text-align: center;
+    }
+    .div-siomyj-2{
+        background-image: url('https://static.wixstatic.com/media/c837a6_4d53da60e30442c39eec7347e205cf86~mv2.jpg/v1/fill/w_683,h_1193,al_l,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_4d53da60e30442c39eec7347e205cf86~mv2.jpg');
+        height: 954px;
+        width: 560px;
+        background-repeat: no-repeat;
+        background-position: top center;
+        background-size: cover;
+        text-align: center;
+    }
+    .siomyj{
+        display: flex;
+        padding-left: 210px;
+        gap: 50px;
+        padding-top: 200px;
+        
+    }
+    .siomyj p{
+        font-size: 14px;
+    }
+    .siomyj h1{
+        font-size: 40px;
+        max-width: 400px;
+        padding-left: 70px;
+
+    }
+    .siomyj img{
+        padding-top: 30px;
+    }
+    .wosmyj div{
+        text-align: center;
+        padding: 50px 230px;
+    }
+    .kartynka8{
+        width: 100%;
+    }
+    .wosmyj div h1{
+        font-size: 50px;
+    }
+    .wosmyj div button{
+        color: white;
+        font-size: 18px;
+        background-color: blueviolet;
+        border-radius: 30px;
+        box-shadow: 0px 0px 25px blueviolet;
+        padding: 15px 80px;
+        margin-top: 20px;
+    }
+    .wosmyj div button:hover{
+    background-color: aliceblue;
+    color: black;
+    }
+
+    .narugnyj h1{
+        font-size: 50px;
+        text-align: center;
+    }
+    .narugnyj{
+        
+        padding: 50px 230px;
+    }
+    .narugnyj div{
+        background-color: #ffffff;
+        border-radius: 100px;
+        display: flex;
+        justify-content: space-between;
+        padding: 7px;
+        padding-left: 15px;
+
+
+    }
+    .narugnyj div button{
+        color: white;
+        font-size: 18px;
+        background-color: blueviolet;
+        border-radius: 30px;
+        box-shadow: 0px 0px 25px blueviolet;
+        padding: 15px 80px;
+        
+    }
+    .narugnyj div button:hover{
+    background-color: rgb(21, 21, 22);
+    color: rgb(255, 255, 255);
+    }
+    .narugnyj div input{
+        border: none;
+        width: 100%;
+        border-radius: 30px;
+        font-size: 20px;
+    }
+    footer{
+        font-size: 13px;
+        padding: 0px 150px;
+        margin-top: 275px;
+        margin-bottom: 50px;
+    }
+    .zownishnifooter{
+        display: flex;
+        justify-content: space-between;
+    }
+    .zownishnifooter div{
+        display: flex;
+        width: 37%;
+        flex-wrap: wrap;
+        margin-right: 0;
+        flex-direction: row-reverse;
+        
+
+    }
+    .zownishnifooter div p{
+        padding-right: 20px;
+        margin: 0;
+    }
+    hr{
+        margin: 30px 0px;
+    }
+    .zownishnifooter1{
+        display: flex;
+        justify-content: space-between;
+    }
+    .zownishnifooter1 div img{
+        width: 40px;
+        height: 22px;
+        margin: auto 0;
+
+    }
+    .zownishnifooter1 div{
+        display: flex;
+        gap: 20px;
+    }
+    
+
+
+
+
+
+
